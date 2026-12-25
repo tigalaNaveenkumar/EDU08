@@ -1,0 +1,273 @@
+:root {
+  --bg: #f4f6fa;
+  --card: #fff;
+  --tx: #14213d;
+  --mut: #667085;
+  --bd: #dde3ee;
+  --navy: #003c67;
+  --gold: #e79a1a;
+  --ok: #1a7f4b;
+  --bad: #b42318;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1621;
+    --card: #182233;
+    --tx: #e8edf5;
+    --mut: #9aa7bd;
+    --bd: #2a3850;
+    --navy: #5fa8dc;
+    --ok: #4cc38a;
+    --bad: #f97066;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1621;
+  --card: #182233;
+  --tx: #e8edf5;
+  --mut: #9aa7bd;
+  --bd: #2a3850;
+  --navy: #5fa8dc;
+  --ok: #4cc38a;
+  --bad: #f97066;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--tx);
+  font:
+    14px/1.45 system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    sans-serif;
+  display: flex;
+}
+aside {
+  width: 230px;
+  background: #003c67;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  flex: none;
+}
+.brand {
+  padding: 16px;
+  border-bottom: 1px solid #ffffff33;
+}
+.brand b {
+  font-size: 17px;
+}
+.brand small {
+  display: block;
+  color: #e79a1a;
+}
+aside a {
+  display: block;
+  padding: 10px 16px;
+  color: #dbe7f3;
+  cursor: pointer;
+  text-decoration: none;
+}
+aside a:hover,
+aside a.on {
+  background: #ffffff1f;
+  color: #fff;
+}
+aside a.sub {
+  padding-left: 34px;
+  font-size: 13px;
+}
+aside a.on {
+  border-left: 3px solid #e79a1a;
+}
+.grp {
+  padding: 12px 16px 4px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #e79a1a;
+  text-transform: uppercase;
+}
+main {
+  flex: 1;
+  padding: 20px;
+  overflow: auto;
+  min-width: 0;
+}
+h2 {
+  margin: 0 0 4px;
+  color: var(--navy);
+}
+p.s {
+  margin: 0 0 16px;
+  color: var(--mut);
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--bd);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.kp {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.kp div {
+  background: var(--card);
+  border: 1px solid var(--bd);
+  border-radius: 10px;
+  padding: 12px;
+}
+.kp b {
+  font-size: 24px;
+  color: var(--navy);
+  display: block;
+}
+.g {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+label {
+  font-size: 12px;
+  color: var(--mut);
+  display: block;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--bd);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--tx);
+  font: inherit;
+}
+button {
+  background: var(--navy);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font: inherit;
+}
+:root[data-theme="dark"] button {
+  color: #0f1621;
+}
+button.o {
+  background: var(--gold);
+  color: #222;
+}
+button.l {
+  background: transparent;
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+.tw {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 560px;
+}
+th,
+td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid var(--bd);
+  vertical-align: middle;
+}
+th {
+  font-size: 12px;
+  color: var(--mut);
+}
+.b {
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-size: 12px;
+  background: var(--bd);
+}
+.b.ok {
+  background: #1a7f4b22;
+  color: var(--ok);
+}
+.b.w {
+  background: #e79a1a33;
+}
+.b.x {
+  background: #b4231822;
+  color: var(--bad);
+}
+.bar {
+  height: 10px;
+  background: var(--bd);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+}
+.msg {
+  background: #1a7f4b1f;
+  border: 1px solid var(--ok);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.flow {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.flow span {
+  background: var(--card);
+  border: 1px solid var(--bd);
+  padding: 6px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+}
+@media print {
+  body > *:not(#prv) {
+    display: none !important;
+  }
+  body {
+    display: block !important;
+    background: #fff !important;
+  }
+  #prv {
+    position: static !important;
+    padding: 0 !important;
+  }
+  .noprint {
+    display: none !important;
+  }
+}
+@media (max-width: 700px) {
+  body {
+    flex-direction: column;
+  }
+  aside {
+    width: 100%;
+    max-height: 42vh;
+  }
+}
